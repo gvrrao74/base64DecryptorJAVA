@@ -1,8 +1,4 @@
 package Hacker;
-// IMPORTANT: If this file is in a subfolder (e.g., 'Hacoer'), UNCOMMENT and edit the line below.
-// If it's in the main folder, keep this line commented out.
-// package YourSubfolder; 
-
 import javax.swing.*;
 import javax.swing.plaf.basic.BasicScrollBarUI;
 import java.awt.*;
@@ -267,4 +263,5 @@ public class HackerDecoder extends JFrame {
         }
         SwingUtilities.invokeLater(() -> new HackerDecoder());
     }
+
 }
